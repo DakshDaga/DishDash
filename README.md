@@ -187,24 +187,6 @@ Errors use:
 }
 ```
 
-## Testing
-
-Backend:
-
-```bash
-cd backend
-npm test
-```
-
-Frontend:
-
-```bash
-cd frontend
-npm test
-```
-
-The backend tests cover listing dishes, toggling publish status, not found behavior, Socket.IO event emission, and summary counts. The frontend tests cover loading, rendering dishes, search filtering, and the empty state.
-
 ## Tradeoffs And Future Improvements
 
 - Authentication is intentionally omitted because the assignment focuses on dish management and live updates.
